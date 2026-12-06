@@ -1,74 +1,61 @@
 <div align="center">
 
-  <!-- Night Desk & Computer Animated Banner -->
-  <img src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" width="100%" alt="Night Chill Desk Setup" />
+  <!-- Banner -->
+  <img src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" width="100%" alt="Night Desk Setup" />
 
   <br /><br />
 
   <h1>Fuzail Fazle Rabbi</h1>
-  <p><b>Software Engineer &bull; Information Technology Student</b></p>
+  <p><b>Full-Stack Software Engineer &bull; Applied AI &amp; Backend Systems</b></p>
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=1000&color=67E8F9&center=true&vCenter=true&width=550&lines=Late+Night+Software+Engineer;Building+Backend+Architectures;Distributed+Web+Systems;Computer+Vision+%26+Applied+AI" alt="Typing Subtitle" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=67E8F9&center=true&vCenter=true&width=560&lines=Full-Stack+Web+%26+Backend+Engineering;API+Architecture+%26+Database+Systems;Applied+AI+%26+Developer+Tooling;Open+for+Collaboration+%26+Engineering+Roles" alt="Typing Subtitle" />
   </p>
 
   <p>
-    <a href="https://github.com/FuzailFr/portfolio">
+    <a href="https://fuzaildev.web.id">
       <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" height="28" alt="Portfolio" />
     </a>
     &nbsp;
-    <a href="https://github.com/FuzailFr">
-      <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub" />
+    <a href="https://github.com/FuzailFr?tab=repositories">
+      <img src="https://img.shields.io/badge/Repositories-0f172a?style=for-the-badge&logo=github&logoColor=white" height="28" alt="Repositories" />
     </a>
   </p>
 
-  <br />
+</div>
 
-  <!-- Tech Stack Grid -->
+---
+
+### About & Engineering Focus
+
+Information Technology student & software engineer focused on building reliable, maintainable systems from database design to responsive user interfaces.
+
+- **Backend & API Architecture:** Designing structured REST APIs, authentication flows, and telemetry/tracking systems with **Python**, **PHP**, **Rust**, and **PostgreSQL / MySQL**.
+- **Full-Stack Web Applications:** Building fast, accessible interfaces with **Next.js**, **React**, and **TypeScript**, deployed on **Vercel** and **Docker**.
+- **Applied AI & Developer Tooling:** Crafting modular agent skills, prompt-engineering workflows, and productivity tooling for AI-assisted development.
+
+---
+
+### Featured Projects
+
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| [**Portfolio (`fuzaildev.web.id`)**](https://github.com/FuzailFr/portfolio) | `Next.js` `TypeScript` | Personal engineering portfolio showcasing production web apps and technical work. |
+| [**antigravity-essentials**](https://github.com/FuzailFr/antigravity-essentials) | `AI Tooling` `Markdown` `Shell` | Curated safety rules and modular engineering skills for AI coding agents. |
+| [**ZailTrack**](https://github.com/FuzailFr/ZailTrack) | `Next.js` `TypeScript` | Web-based tracking & status management application deployed in Asia (`sin1`). |
+
+---
+
+### Tech Stack
+
+<div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,php,mysql,ts,js,nextjs,laravel,flask,docker,linux,git&theme=dark" alt="Tech Stack" />
-  </a>
-
-</div>
-
-<br />
-
----
-
-### Focus & Engineering <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="22" alt="Tech" />
-
-- **Backend Architecture & Telemetry:** Building robust backend services, structured APIs, and status tracking systems with Python, PHP, and MySQL.
-- **Modern Web Applications:** Crafting fast, responsive interfaces using Next.js, React 19, and TypeScript.
-- **Applied AI & Developer Tooling:** Engineering computer vision workflows and modular skill bundles for agentic AI.
-
----
-
-### Featured Repositories <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="22" alt="Repos" />
-
-<div align="center">
-  <a href="https://github.com/FuzailFr/portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FuzailFr&repo=portfolio&theme=nightowl&border_radius=10" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/FuzailFr/antigravity-essentials">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FuzailFr&repo=antigravity-essentials&theme=nightowl&border_radius=10" alt="Antigravity Essentials" />
-  </a>
-  <br /><br />
-  <a href="https://github.com/FuzailFr/ZailTrack">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FuzailFr&repo=ZailTrack&theme=nightowl&border_radius=10" alt="ZailTrack" />
+    <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,python,php,rust,mysql,postgres,docker,linux,git,vercel&theme=dark" alt="Tech Stack" />
   </a>
 </div>
 
 ---
 
-### Night Activity & Stats <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="22" alt="Stats" />
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FuzailFr&show_icons=true&theme=nightowl&border_radius=10" height="155" alt="GitHub Stats" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FuzailFr&layout=compact&theme=nightowl&border_radius=10" height="155" alt="Top Languages" />
-</p>
-
 <div align="center">
-  <sub><i>"Engineering in silence under the moonlight."</i></sub>
+  <sub><i>"Clean architecture, measurable performance, and reliable delivery."</i></sub>
 </div>
