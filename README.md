@@ -33,5 +33,5 @@ Information Technology student and software engineer focused on building reliabl
 ### Tech Stack
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,python,php,rust,postgres,mysql,docker,linux,git,vercel&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,python,php,rust,postgres,mysql,docker,linux,git,github,vercel&perline=15&theme=dark" width="100%" alt="Tech Stack" />
 </a>
