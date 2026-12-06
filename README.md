@@ -1,7 +1,9 @@
 # Fuzail Fazle Rabbi
 
-**Full-Stack Software Engineer · Backend Systems & Applied AI**  
-[Portfolio (`fuzaildev.web.id`)](https://fuzaildev.web.id) · [GitHub Repositories](https://github.com/FuzailFr?tab=repositories)
+**Full-Stack Software Engineer · Backend Systems & Applied AI**
+
+[![Portfolio](https://img.shields.io/badge/fuzaildev.web.id-0f172a?style=flat-square&logo=googlechrome&logoColor=38bdf8)](https://fuzaildev.web.id)
+[![GitHub](https://img.shields.io/badge/Repositories-1e293b?style=flat-square&logo=github&logoColor=ffffff)](https://github.com/FuzailFr?tab=repositories)
 
 ---
 
