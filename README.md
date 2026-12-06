@@ -30,4 +30,6 @@ Information Technology student and software engineer focused on building reliabl
 
 ### Tech Stack
 
-`TypeScript` · `JavaScript` · `Next.js` · `React` · `Tailwind CSS` · `Python` · `PHP` · `Rust` · `PostgreSQL` · `MySQL` · `Docker` · `Linux` · `Git` · `Vercel`
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,python,php,rust,postgres,mysql,docker,linux,git,vercel&theme=dark" alt="Tech Stack" />
+</a>
