@@ -36,13 +36,25 @@ Information Technology student & software engineer focused on building reliable,
 
 ---
 
-### Featured Projects
+### Personal & Production Projects
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
 | [**Portfolio (`fuzaildev.web.id`)**](https://github.com/FuzailFr/portfolio) | `Next.js` `TypeScript` | Personal engineering portfolio showcasing production web apps and technical work. |
-| [**antigravity-essentials**](https://github.com/FuzailFr/antigravity-essentials) | `AI Tooling` `Markdown` `Shell` | Curated safety rules and modular engineering skills for AI coding agents. |
+| [**antigravity-essentials**](https://github.com/FuzailFr/antigravity-essentials) | `AI Tooling` `JavaScript` `Shell` | Token-efficient AI skills and safety rules for Antigravity, Claude, Cursor & ChatGPT. |
 | [**ZailTrack**](https://github.com/FuzailFr/ZailTrack) | `Next.js` `TypeScript` | Web-based tracking & status management application deployed in Asia (`sin1`). |
+| [**Rouve-Co.**](https://github.com/FuzailFr/Rouve-Co.) | `Web` `CSS` `Rust` | Streetwear e-commerce web platform (`rouve-co.vercel.app`). |
+
+---
+
+### Academic & Algorithm Experiments
+
+| Project | Stack | Focus |
+| :--- | :--- | :--- |
+| [**enemy_ai_pathfinding**](https://github.com/FuzailFr/enemy_ai_pathfinding) | `Python` | Enemy AI pathfinding implementation using the A* algorithm. |
+| [**game-ai-npc-decision-making**](https://github.com/FuzailFr/game-ai-npc-decision-making) | `Python` | NPC decision-making simulation for game AI coursework. |
+| [**Tower-of-Hanoi-Solver**](https://github.com/FuzailFr/Tower-of-Hanoi-Solver) | `Python` | Recursive & algorithmic Tower of Hanoi solver. |
+| [**Smart-Waste-Management**](https://github.com/FuzailFr/Smart-Waste-Management) | `HTML` `CSS` | Smart waste management web prototype. |
 
 ---
 
